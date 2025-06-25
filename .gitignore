@@ -44,3 +44,9 @@ yarn-error.log*
 dist/
 build/
 
+# Coverage
+coverage/
+coverage.json
+.coverage_artifacts
+.coverage_cache
+
