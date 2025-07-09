@@ -117,6 +117,11 @@ await treasuryModule.schedulePayment(
 - [Architecture Guide](./docs/ARCHITECTURE.md)
 - [API Reference](./docs/API.md)
 - [Integration Guide](./docs/INTEGRATION_GUIDE.md)
+- [Deployment Guide](./docs/DEPLOYMENT.md)
+- [Testing Guide](./docs/TESTING.md)
+- [Troubleshooting](./docs/TROUBLESHOOTING.md)
+- [FAQ](./docs/FAQ.md)
+- [Changelog](./docs/CHANGELOG.md)
 
 ## Use Cases
 
