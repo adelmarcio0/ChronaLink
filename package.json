@@ -13,6 +13,7 @@
     "create-job": "hardhat run scripts/create-test-job.js",
     "check-job": "hardhat run scripts/check-job-status.js",
     "grant-roles": "hardhat run scripts/grant-roles.js",
+    "deploy-example": "hardhat run scripts/deploy-example.js",
     "clean": "hardhat clean",
     "node": "hardhat node"
   },
