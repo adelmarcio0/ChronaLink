@@ -14,6 +14,9 @@
     "check-job": "hardhat run scripts/check-job-status.js",
     "grant-roles": "hardhat run scripts/grant-roles.js",
     "deploy-example": "hardhat run scripts/deploy-example.js",
+    "pause-job": "hardhat run scripts/pause-job.js",
+    "resume-job": "hardhat run scripts/resume-job.js",
+    "cancel-job": "hardhat run scripts/cancel-job.js",
     "clean": "hardhat clean",
     "node": "hardhat node"
   },
