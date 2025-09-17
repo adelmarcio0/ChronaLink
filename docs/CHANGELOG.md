@@ -33,6 +33,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### In Progress
+- Additional test coverage improvements
+- Enhanced documentation
+- Gas optimization analysis
+
 ### Planned
 - Cross-chain scheduling support
 - Advanced cron expression parser
