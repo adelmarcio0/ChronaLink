@@ -187,4 +187,11 @@ For questions and support:
 - Built with [Hardhat](https://hardhat.org/)
 - Powered by [Chainlink Automation](https://chain.link/)
 - Deployed on [Arbitrum](https://arbitrum.io/)
+- Uses [OpenZeppelin](https://openzeppelin.com/) contracts
+
+## Version
+
+Current version: 1.0.0
+
+See [CHANGELOG.md](docs/CHANGELOG.md) for release history.
 
