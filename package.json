@@ -2,6 +2,14 @@
   "name": "chronalink",
   "version": "1.0.0",
   "description": "Temporal Smart Contract Automation Protocol for Arbitrum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adelmarcio0/ChronaLink.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adelmarcio0/ChronaLink/issues"
+  },
+  "homepage": "https://github.com/adelmarcio0/ChronaLink#readme",
   "main": "index.js",
   "scripts": {
     "compile": "hardhat compile",
