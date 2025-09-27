@@ -122,6 +122,9 @@ await treasuryModule.schedulePayment(
 - [Troubleshooting](./docs/TROUBLESHOOTING.md)
 - [FAQ](./docs/FAQ.md)
 - [Changelog](./docs/CHANGELOG.md)
+- [Roadmap](./docs/ROADMAP.md)
+- [Examples](./docs/EXAMPLES.md)
+- [Glossary](./docs/GLOSSARY.md)
 
 ## Use Cases
 
