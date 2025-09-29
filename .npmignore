@@ -1,0 +1,33 @@
+# Test files
+test/
+*.test.js
+
+# Documentation (keep README)
+docs/
+!README.md
+
+# Build artifacts
+artifacts/
+cache/
+coverage/
+
+# Development files
+.env*
+!.env.example
+.prettierrc
+.solhint.json
+.editorconfig
+
+# Git files
+.git/
+.gitignore
+.github/
+
+# Project files
+hardhat.config.js
+scripts/
+
+# Sensitive files
+github_accounts.csv
+project_description.txt
+
