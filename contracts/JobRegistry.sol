@@ -5,6 +5,8 @@ pragma solidity ^0.8.20;
  * @title JobRegistry
  * @notice Stores and validates job metadata for scheduled executions
  * @dev Central registry for all job configurations and state management
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract JobRegistry {
     enum ScheduleType {
