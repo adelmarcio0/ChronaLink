@@ -25,6 +25,7 @@
     "pause-job": "hardhat run scripts/pause-job.js",
     "resume-job": "hardhat run scripts/resume-job.js",
     "cancel-job": "hardhat run scripts/cancel-job.js",
+    "list-jobs": "hardhat run scripts/list-jobs.js",
     "clean": "hardhat clean",
     "node": "hardhat node"
   },
