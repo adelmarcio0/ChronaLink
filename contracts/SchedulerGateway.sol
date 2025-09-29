@@ -11,6 +11,8 @@ import "./ExecutionGuard.sol";
  * @title SchedulerGateway
  * @notice Entry point for scheduling and managing jobs in the ChronaLink protocol
  * @dev Orchestrates job creation, execution, and lifecycle management
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract SchedulerGateway is ReentrancyGuard {
     AccessRegistry public accessRegistry;
