@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Production release of ChronaLink on Arbitrum mainnet.
 
+**Release Date**: September 30, 2025  
+**Network**: Arbitrum One  
+**Compiler**: Solidity 0.8.20
+
 ## [1.0.0] - 2025-09-30
 
 ### Added
