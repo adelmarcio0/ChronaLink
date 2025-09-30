@@ -9,6 +9,8 @@ import "./AccessRegistry.sol";
  * @title TreasuryModule
  * @notice Manages scheduled payouts for payroll, DAO operations, and airdrops
  * @dev Integrates with ERC20 tokens for automated payment distribution
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract TreasuryModule is ReentrancyGuard {
     AccessRegistry public accessRegistry;
