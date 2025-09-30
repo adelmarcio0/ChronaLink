@@ -7,6 +7,8 @@ import "./AccessRegistry.sol";
  * @title ExecutorPool
  * @notice Manages authorized executors and their rewards
  * @dev Handles executor registration, tracking, and reward distribution
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract ExecutorPool {
     struct Executor {
