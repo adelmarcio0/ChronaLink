@@ -7,6 +7,8 @@ import "@openzeppelin/contracts/access/AccessControl.sol";
  * @title AccessRegistry
  * @notice Manages role-based access control for the ChronaLink protocol
  * @dev Implements hierarchical role management for admin, executor, and owner roles
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract AccessRegistry is AccessControl {
     bytes32 public constant ADMIN_ROLE = keccak256("ADMIN_ROLE");
