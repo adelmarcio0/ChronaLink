@@ -7,6 +7,8 @@ import "./AccessRegistry.sol";
  * @title ExecutionGuard
  * @notice Provides runtime validation for job execution
  * @dev Implements various guard conditions to prevent invalid or unsafe executions
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract ExecutionGuard {
     AccessRegistry public accessRegistry;
