@@ -9,6 +9,8 @@ import "./JobRegistry.sol";
  * @title ChainlinkAutomationAdapter
  * @notice Adapter contract for Chainlink Automation integration
  * @dev Bridges ChronaLink protocol with Chainlink's automation system
+ * @author ChronaLink Team
+ * @custom:security-contact adelmarcio0@gmail.com
  */
 contract ChainlinkAutomationAdapter is IChainlinkAutomation {
     SchedulerGateway public schedulerGateway;
