@@ -194,7 +194,15 @@ For questions and support:
 
 ## Version
 
-Current version: 1.0.0
+**Current version: 1.0.0** (Released: September 30, 2025)
 
 See [CHANGELOG.md](docs/CHANGELOG.md) for release history.
+
+## Stats
+
+- 7 Core Contracts
+- 100+ Test Cases
+- 15+ Utility Scripts
+- Complete Documentation
+- Arbitrum Mainnet Ready
 
